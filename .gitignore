@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 .venv/
+=======
+.venv/
+__pycache__/
+>>>>>>> eefb4b1c83459367f1865ce7357ad159ca75b91c
